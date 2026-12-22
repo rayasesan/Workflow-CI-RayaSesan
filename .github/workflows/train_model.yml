@@ -71,7 +71,7 @@ jobs:
           git push
 
       - name: Build Docker image with MLflow
-        run: mlflow models build-docker --model-uri "runs:/$RUN_ID/model" --name "$IMAGE"
+        run: mlflow models build-docker --model-uri "runs:/$RUN_ID/model" --name "$IMAGE" --env-manager local
 
       - name: Smoke test Docker image
         run: |

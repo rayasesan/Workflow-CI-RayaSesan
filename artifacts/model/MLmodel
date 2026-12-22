@@ -15,8 +15,8 @@ flavors:
     sklearn_version: 1.5.2
 mlflow_version: 2.19.0
 model_size_bytes: 1188275
-model_uuid: 9bd24552764a47f1928355a8015b923e
-run_id: 6ddef35f1a3f4d3f92c40673db83c090
+model_uuid: 77b5471f09f04a1ca0654e590eceb766
+run_id: 3f72169b20244f2595382798a552b3af
 signature:
   inputs: '[{"type": "double", "name": "SibSp", "required": true}, {"type": "double",
     "name": "Parch", "required": true}, {"type": "double", "name": "Fare", "required":
@@ -40,4 +40,4 @@ signature:
     "required": true}]'
   outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
   params: null
-utc_time_created: '2026-12-22 10:16:11.061477'
+utc_time_created: '2026-12-22 10:25:05.736050'
